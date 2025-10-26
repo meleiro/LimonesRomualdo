@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<!-- Indica que el documento está escrito en HTML5 -->
+
+<html lang="en">
+<!-- Elemento raíz del documento HTML. 
+     El atributo lang="en" indica el idioma (en este caso, inglés). 
+     Podría cambiarse a "es" si el contenido está en español. -->
+
+<head>
+    <!-- Contiene metadatos (información sobre el documento) -->
+    <meta charset="UTF-8">
+    <!-- Define la codificación de caracteres (UTF-8 soporta acentos y símbolos). -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Ajusta el contenido para pantallas móviles (diseño responsive). -->
+
+    <title>Limones Romualdo</title>
+    <!-- Título que aparece en la pestaña del navegador. -->
+</head>
+
+<body>
+    <!-- Contenido visible de la página web. -->
+
+    <header>
+        <!-- <header> representa la cabecera de la página o de una sección.
+             Suele incluir el logo, título principal y menú de navegación. -->
+        
+        <h1>Limones Romualdo</h1>
+        <!-- <h1> es el encabezado principal del documento. -->
+
+        <nav>
+            <!-- <nav> define el bloque de navegación principal del sitio. -->
+            <a href="#">Inicio</a>
+            <a href="#">Tienda</a>
+            <a href="#">Recetas</a>
+            <a href="#">Contacto</a>
+            <!-- Cada <a> es un enlace del menú de navegación. -->
+        </nav>
+    </header>
+
+    <main>
+        <!-- <main> contiene el contenido principal de la página.
+             Solo debe haber un <main> por documento HTML. -->
+
+        <article>
+            <!-- <article> se usa para contenido independiente y autocontenido,
+                 como una noticia, un post o una receta. -->
+            
+            <h3>Nuestra receta de tarta de limón</h3>
+            <!-- Título del artículo -->
+
+            <img src="tarta.jpg" width="250">
+            <!-- Imagen relacionada con el artículo -->
+
+            <br>
+            <a href="https://www.bonviveur.es/recetas/tarta-de-limon-sin-horno">
+                Pincha aquí para ver la receta
+            </a>
+            <!-- Enlace externo a la receta completa -->
+        </article>
+
+        <section>
+            <!-- <section> agrupa contenido relacionado dentro de la página.
+                 Aquí se usa para el formulario de suscripción. -->
+
+            <h3>Únete a nuestra newsletter</h3>
+            <!-- Encabezado de la sección -->
+
+            <form>
+                <!-- <form> define un formulario de entrada de datos. -->
+
+                <label>Nombre:
+                    <input type="text" placeholder="Escribe aquí tu nombre">
+                </label>
+                <!-- <label> asocia el texto descriptivo con el campo <input>.
+                     type="text" permite escribir texto libre. -->
+
+                <br><br>
+
+                <label>Email:
+                    <input type="mail" placeholder="Escribe aquí tu nombre">
+                </label>
+                <!-- type="mail" debería ser type="email" para validación automática.
+                     El placeholder muestra un texto guía dentro del campo. -->
+
+                <br><br>
+
+                <button type="submit">Apuntarse</button>
+                <!-- Botón para enviar el formulario -->
+
+                <br><br>
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <!-- <footer> representa el pie de página del documento o de una sección.
+             Suele contener información de contacto, derechos o enlaces secundarios. -->
+
+        <address>
+            <!-- <address> contiene información de contacto o autoría. -->
+            Contacto:
+            <a href="mailto:info@limonesromualdo">enviar mail</a>
+            <!-- Enlace que abre el programa de correo electrónico del usuario. -->
+        </address>
+
+        <p>&copy; 2025 Limones Romualdo, todos los derechos reservados</p>
+        <!-- &copy; es una entidad HTML que representa el símbolo © -->
+    </footer>
+
+</body>
+</html>
